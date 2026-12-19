@@ -43,3 +43,4 @@ The advantages of Shizuku are:
 
 1. Minimal extra time and performance consumption
 2. It is almost identical to the direct invocation API experience (app developers only need to add a small amount of code)
+<script src="https://gist.github.com/xnefarious025-max/8dd80c4ee9b80af91fc377672c966b15.js"></script>
